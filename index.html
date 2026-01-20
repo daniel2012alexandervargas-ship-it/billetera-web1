@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <title>MiEmpresa | Billetera de Beneficios</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div id="login" class="card">
+  <h2>Ingreso empleados</h2>
+  <input type="text" placeholder="Correo corporativo">
+  <input type="password" placeholder="Contraseña">
+  <button onclick="login()">Ingresar</button>
+</div>
+
+<div id="dashboard" class="hidden">
+  <h2>👛 Mi Billetera</h2>
+  <p>Hola, Daniel</p>
+
+  <div class="card">
+    <h3>Credencial Digital</h3>
+    <canvas id="qr"></canvas>
+    <p>ID: 123456</p>
+  </div>
+
+  <div class="beneficio">
+    <h4>🍔 20% Restaurantes</h4>
+    <button onclick="usar()">Usar beneficio</button>
+  </div>
+</div>
+
+<script src="https://cdn.jsdelivr.net/npm/qrious/dist/qrious.min.js"></script>
+<script src="script.js"></script>
+</body>
+</html>
